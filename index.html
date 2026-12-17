@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osteria Focarè — Wood-fired Italian kitchen</title>
+  <meta name="description" content="Osteria Focarè: a wood-fired Italian kitchen on Rosewater Lane. Seasonal plates, natural wine, warm rooms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-6 0-10 4-10 9 0 6 5 9 5 16h10c0-7 5-10 5-16 0-5-4-9-10-9z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 31h8M17 35h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span>Osteria <em>Focarè</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+        <a href="#reserve" class="btn btn-primary nav-cta">Reserve a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Fire, flour, and the slow pleasures of the table.</h1>
+          <p class="lead">A wood-fired Italian kitchen on Rosewater Lane, plate-sharing sized for hunger and conversation alike.</p>
+          <div class="hero-actions">
+            <a href="#reserve" class="btn btn-primary btn-lg">Reserve a table</a>
+            <a href="#menu" class="btn btn-ghost btn-lg">See the menu</a>
+          </div>
+        </div>
+        <figure class="hero-media reveal">
+          <!-- Replace with: <img src="images/hero-dining-room.jpg" alt="The dining room at Osteria Focarè" /> -->
+          <svg viewBox="0 0 640 480" role="img" aria-label="Placeholder illustration of a candlelit dining room">
+            <rect width="640" height="480" fill="#2a211c"/>
+            <rect x="60" y="80" width="180" height="300" rx="10" fill="#3a2e26"/>
+            <rect x="90" y="120" width="120" height="160" rx="8" fill="#5a4636"/>
+            <rect x="300" y="140" width="260" height="14" rx="7" fill="#6b5342"/>
+            <rect x="300" y="154" width="260" height="10" rx="5" fill="#f0e4d0"/>
+            <circle cx="330" cy="120" r="10" fill="#e8a13c"/>
+            <circle cx="430" cy="118" r="12" fill="#e8a13c"/>
+            <circle cx="520" cy="122" r="9" fill="#e8a13c"/>
+            <rect x="0" y="420" width="640" height="60" fill="#1f1813"/>
+            <rect x="480" y="60" width="120" height="300" rx="10" fill="#332922"/>
+            <circle cx="540" cy="200" r="34" fill="#c96f4a"/>
+          </svg>
+          <figcaption class="media-note">Placeholder art — replace with a photo of your dining room</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Menu ============ -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">The menu</p>
+          <h2>Cooked over oak, changed with the seasons.</h2>
+          <p class="muted">Sample menu for demonstration — swap in your own dishes and prices.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Menu courses">
+          <button class="tab" id="tab-antipasti" role="tab" aria-selected="true" aria-controls="panel-menu" data-course="antipasti">Antipasti</button>
+          <button class="tab" id="tab-pasta" role="tab" aria-selected="false" aria-controls="panel-menu" data-course="pasta">Pasta</button>
+          <button class="tab" id="tab-mains" role="tab" aria-selected="false" aria-controls="panel-menu" data-course="mains">From the fire</button>
+          <button class="tab" id="tab-dolci" role="tab" aria-selected="false" aria-controls="panel-menu" data-course="dolci">Dolci</button>
+        </div>
+        <div id="panel-menu" role="tabpanel" aria-labelledby="tab-antipasti" tabindex="0">
+          <ul class="menu-list" id="menuList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Story ============ -->
+    <section class="section" id="story">
+      <div class="container split">
+        <figure class="split-media reveal">
+          <!-- Replace with: <img src="images/chef-at-hearth.jpg" alt="Chef Elena working the hearth" /> -->
+          <svg viewBox="0 0 560 420" role="img" aria-label="Placeholder illustration of a chef at the hearth">
+            <rect width="560" height="420" fill="#efe6d8"/>
+            <rect x="40" y="260" width="480" height="120" rx="8" fill="#3a2e26"/>
+            <rect x="120" y="220" width="120" height="60" rx="6" fill="#c96f4a"/>
+            <path d="M150 220c0-40 60-40 60 0z" fill="#e8a13c"/>
+            <circle cx="300" cy="150" r="46" fill="#d8b28f"/>
+            <rect x="252" y="196" width="96" height="110" rx="20" fill="#2f5d3a"/>
+            <rect x="262" y="300" width="30" height="80" fill="#1f1813"/>
+            <rect x="308" y="300" width="30" height="80" fill="#1f1813"/>
+            <rect x="380" y="180" width="120" height="16" rx="8" fill="#6b5342"/>
+          </svg>
+          <figcaption class="media-note">Placeholder art — replace with a photo of your kitchen</figcaption>
+        </figure>
+        <div class="split-copy reveal">
+          <p class="kicker">Our story</p>
+          <h2>One hearth, forty seats, no shortcuts.</h2>
+          <p>Chef Elena Rota came home from ten years in Bologna with one idea: cook close to the fire and let the season write the menu. Everything that reaches your table passes the oak hearth at the centre of the room.</p>
+          <ul class="checklist">
+            <li>Pasta rolled each morning by hand</li>
+            <li>Vegetables from Marsden Farm, two miles away</li>
+            <li>A natural wine list built for long dinners</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Gallery ============ -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Gallery</p>
+          <h2>The room, the plates, the evenings.</h2>
+          <p class="muted">Placeholder frames — drop your photos into an <code>images/</code> folder and swap each <code>&lt;svg&gt;</code> for an <code>&lt;img&gt;</code>.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: burrata and tomatoes"><rect width="400" height="300" fill="#e9dcc8"/><circle cx="180" cy="150" r="60" fill="#f5efe2"/><circle cx="180" cy="150" r="44" fill="#e6d2ae"/><circle cx="290" cy="110" r="26" fill="#c0392b"/><circle cx="310" cy="190" r="22" fill="#d35400"/></svg><figcaption>Burrata, farm tomatoes</figcaption></figure>
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: tagliatelle plate"><rect width="400" height="300" fill="#efe6d8"/><circle cx="200" cy="150" r="90" fill="#f5efe2"/><path d="M140 150c20-40 100-40 120 0-20 40-100 40-120 0z" fill="#d8a24a"/><circle cx="200" cy="150" r="10" fill="#7a5a2e"/></svg><figcaption>Hand-cut tagliatelle</figcaption></figure>
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: fire-grilled steak"><rect width="400" height="300" fill="#3a2e26"/><ellipse cx="200" cy="160" rx="110" ry="70" fill="#6b4a34"/><ellipse cx="200" cy="160" rx="80" ry="48" fill="#8a5a3e"/><path d="M120 90q80-40 160 0" stroke="#e8a13c" stroke-width="6" fill="none"/></svg><figcaption>Oak-grilled bavette</figcaption></figure>
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: tiramisu"><rect width="400" height="300" fill="#e9dcc8"/><rect x="120" y="110" width="160" height="100" rx="8" fill="#f5efe2"/><rect x="120" y="110" width="160" height="24" fill="#7a5a2e"/><rect x="120" y="186" width="160" height="24" fill="#c9a86a"/></svg><figcaption>Tiramisù della casa</figcaption></figure>
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: dining room evening"><rect width="400" height="300" fill="#2a211c"/><rect x="60" y="60" width="280" height="180" rx="10" fill="#3a2e26"/><circle cx="120" cy="150" r="14" fill="#e8a13c"/><circle cx="230" cy="140" r="16" fill="#e8a13c"/><rect x="0" y="260" width="400" height="40" fill="#1f1813"/></svg><figcaption>The room at dusk</figcaption></figure>
+          <figure class="photo reveal"><svg viewBox="0 0 400 300" role="img" aria-label="Placeholder: natural wine glasses"><rect width="400" height="300" fill="#efe6d8"/><path d="M150 90h40l-6 50h-28z" fill="#8a2f3e" opacity="0.85"/><path d="M210 90h40l-6 50h-28z" fill="#d8b28f" opacity="0.9"/><rect x="160" y="145" width="4" height="60" fill="#6b5342"/><rect x="220" y="145" width="4" height="60" fill="#6b5342"/></svg><figcaption>Wines by the glass</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Reserve ============ -->
+    <section class="section" id="reserve">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <p class="kicker">Reservations</p>
+          <h2>Save a table by the fire.</h2>
+          <p class="muted">Demo form — bookings are saved in this browser only (localStorage), not sent anywhere.</p>
+        </div>
+        <form id="reserveForm" class="form reveal" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="rName">Name *</label>
+              <input class="input" id="rName" name="name" required autocomplete="name" />
+              <p class="field-error" data-for="rName" hidden>Please tell us your name.</p>
+            </div>
+            <div class="field">
+              <label for="rEmail">Email *</label>
+              <input class="input" type="email" id="rEmail" name="email" required autocomplete="email" />
+              <p class="field-error" data-for="rEmail" hidden>Please enter a valid email address.</p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="rDate">Date *</label>
+              <input class="input" type="date" id="rDate" name="date" required />
+              <p class="field-error" data-for="rDate" hidden>Please choose a date from today onward.</p>
+            </div>
+            <div class="field">
+              <label for="rTime">Time *</label>
+              <select class="input" id="rTime" name="time" required>
+                <option value="">Choose a time…</option>
+                <option>17:30</option><option>18:00</option><option>18:30</option>
+                <option>19:00</option><option>19:30</option><option>20:00</option>
+                <option>20:30</option><option>21:00</option>
+              </select>
+              <p class="field-error" data-for="rTime" hidden>Please choose a time.</p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="rGuests">Guests *</label>
+              <select class="input" id="rGuests" name="guests" required>
+                <option value="">How many?…</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7 or more (call us)</option>
+              </select>
+              <p class="field-error" data-for="rGuests" hidden>Please choose a party size.</p>
+            </div>
+            <div class="field">
+              <label for="rNotes">Notes</label>
+              <input class="input" id="rNotes" name="notes" placeholder="Allergies, celebrations, window seat…" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Request booking</button>
+          <p class="form-status" id="reserveStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ Visit ============ -->
+    <section class="section section-alt" id="visit">
+      <div class="container split">
+        <div class="split-copy reveal">
+          <p class="kicker">Visit us</p>
+          <h2>14 Rosewater Lane, Old Mill district.</h2>
+          <ul class="hours-list">
+            <li><span>Tuesday to Thursday</span><span>5 pm – 10 pm</span></li>
+            <li><span>Friday and Saturday</span><span>5 pm – 11:30 pm</span></li>
+            <li><span>Sunday</span><span>12 pm – 9 pm</span></li>
+            <li><span>Monday</span><span>Closed</span></li>
+          </ul>
+          <p><a href="tel:+15550142233">+1 (555) 014-2233</a><br /><a href="mailto:ciao@osteriafocare.com">ciao@osteriafocare.com</a></p>
+        </div>
+        <figure class="split-media reveal">
+          <!-- Replace with: <img src="images/map.png" alt="Map showing the restaurant location" /> -->
+          <svg viewBox="0 0 520 340" role="img" aria-label="Placeholder map of the Old Mill district">
+            <rect width="520" height="340" fill="#e9dcc8"/>
+            <path d="M0 100 H520" stroke="#cbb99a" stroke-width="16"/>
+            <path d="M160 0 V340" stroke="#cbb99a" stroke-width="12"/>
+            <path d="M360 0 V340" stroke="#cbb99a" stroke-width="12"/>
+            <rect x="50" y="150" width="80" height="60" rx="6" fill="#dcc9a8"/>
+            <rect x="200" y="220" width="110" height="70" rx="6" fill="#dcc9a8"/>
+            <rect x="400" y="140" width="90" height="60" rx="6" fill="#dcc9a8"/>
+            <circle cx="260" cy="140" r="18" fill="#c96f4a"/>
+            <circle cx="260" cy="140" r="8" fill="#2a211c"/>
+          </svg>
+          <figcaption class="media-note">Placeholder map — replace with a real one</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="index.html">Osteria <em>Focarè</em></a>
+        <p>14 Rosewater Lane<br />Old Mill district</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4>Explore</h4>
+        <a href="#menu">Menu</a>
+        <a href="#story">Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve">Reservations</a>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+15550142233">+1 (555) 014-2233</a><br /><a href="mailto:ciao@osteriafocare.com">ciao@osteriafocare.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Osteria Focarè. Sample website for demonstration.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/reserve.js"></script>
+</body>
+</html>
